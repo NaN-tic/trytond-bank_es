@@ -14,8 +14,7 @@ def import_banks():
     if not Country.search([('code', '=', 'ES')]):
         country = Country(code='ES', name='Spain')
         country.save()
-    session_id, _, _ = LoadBank.create()
-    load = LoadBank(session_id)
+    load = LoadBank()
     load.transition_accept()
 
 
