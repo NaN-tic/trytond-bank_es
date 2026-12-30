@@ -33,3 +33,7 @@ msgstr "Accepta"
 msgctxt "wizard_button:load.banks,start,end:"
 msgid "Cancel"
 msgstr "Cancel·la"
+
+msgctxt "model:load.banks.start,string:"
+msgid "Load Banks Start"
+msgstr "Inici de l’addició de bancs espanyols"
